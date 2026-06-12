@@ -1,0 +1,53 @@
+.productos-page { max-width: 1200px; margin: 0 auto; }
+
+.productos-page__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.productos-page__title {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--primary-dark);
+}
+
+.productos-page__count {
+  background: var(--primary-light);
+  color: var(--primary);
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 4px 12px;
+  border-radius: 12px;
+}
+
+.productos-page__search {
+  width: 100%;
+  max-width: 420px;
+  padding: 10px 16px;
+  border: 1.5px solid var(--gray);
+  border-radius: 24px;
+  font-size: 0.95rem;
+  font-family: inherit;
+  margin-bottom: 24px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.productos-page__search:focus {
+  border-color: var(--primary);
+}
+
+.productos-page__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.page-error {
+  text-align: center;
+  padding: 60px;
+  color: #c62828;
+  font-size: 1rem;
+}

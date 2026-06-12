@@ -1,0 +1,26 @@
+.layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.layout__body {
+  display: flex;
+  flex: 1;
+  position: relative;
+}
+
+.layout__main {
+  flex: 1;
+  padding: 24px;
+  margin-left: 0;
+  min-height: calc(100vh - 64px);
+  background: var(--gray-light);
+}
+
+.layout__overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  z-index: 99;
+}
